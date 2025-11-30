@@ -1,0 +1,7 @@
+Name: blog.rpc
+ListenOn: 0.0.0.0:8082
+Etcd:
+  Hosts:
+    - 127.0.0.1:2379
+  Key: blog.rpc
+DataSource: postgres://postgres:123456@127.0.0.1:5432/postgres?sslmode=disable

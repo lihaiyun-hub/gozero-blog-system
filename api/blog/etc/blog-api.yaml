@@ -1,0 +1,16 @@
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800

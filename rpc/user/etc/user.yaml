@@ -1,0 +1,7 @@
+Name: user.rpc
+ListenOn: 0.0.0.0:8081
+Etcd:
+  Hosts:
+  - 127.0.0.1:2379
+  Key: user.rpc
+DataSource: postgres://postgres:123456@127.0.0.1:5432/postgres?sslmode=disable

@@ -1,0 +1,163 @@
+syntax = "proto3";
+package blog;
+option go_package = "blog.io/rpc/blog";
+
+message Pagination {
+  int32 page = 1;
+  int32 limit = 2;
+}
+
+message PageMeta {
+  int64 total = 1;
+  int32 page = 2;
+  int32 limit = 3;
+}
+
+message Empty {}
+
+enum PostStatus {
+  POST_STATUS_UNSPECIFIED = 0;
+  POST_STATUS_DRAFT = 1;
+  POST_STATUS_PUBLISHED = 2;
+  POST_STATUS_ARCHIVED = 3;
+  POST_STATUS_DELETED = 4;
+}
+
+enum CommentStatus {
+  COMMENT_STATUS_UNSPECIFIED = 0;
+  COMMENT_STATUS_PENDING = 1;
+  COMMENT_STATUS_APPROVED = 2;
+  COMMENT_STATUS_REJECTED = 3;
+}
+
+message Post {
+  int64 id = 1;
+  string title = 2;
+  string content = 3;
+  string excerpt = 4;
+  string slug = 5;
+  PostStatus status = 6;
+  string comment_status = 7;
+  int32 comment_count = 8;
+  int64 created_at = 9;
+  int64 updated_at = 10;
+  int64 published_at = 11;
+  int64 deleted_at = 12;
+  int64 user_id = 13;
+}
+
+message CreatePostRequest {
+  int64 user_id = 1;
+  string title = 2;
+  string content = 3;
+  string excerpt = 4;
+  string slug = 5;
+  PostStatus status = 6;
+  string comment_status = 7;
+}
+
+message CreatePostResponse {
+  Post post = 1;
+}
+
+message UpdatePostRequest {
+  int64 id = 1;
+  int64 user_id = 2;
+  string title = 3;
+  string content = 4;
+  string excerpt = 5;
+  PostStatus status = 6;
+  string comment_status = 7;
+}
+
+message UpdatePostResponse {
+  Post post = 1;
+}
+
+message SoftDeletePostRequest {
+  int64 id = 1;
+  int64 user_id = 2;
+}
+
+message SoftDeletePostResponse {}
+
+message GetPostRequest {
+  int64 id = 1;
+}
+
+message GetPostResponse {
+  Post post = 1;
+}
+
+message ListPostsRequest {
+  Pagination pagination = 1;
+  PostStatus status = 2;
+}
+
+message ListPostsResponse {
+  int64 total = 1;
+  repeated Post posts = 2;
+  int32 page = 3;
+  int32 limit = 4;
+}
+
+message ListUserPostsRequest {
+  int64 user_id = 1;
+  Pagination pagination = 2;
+  PostStatus status = 3;
+}
+
+message ListUserPostsResponse {
+  int64 total = 1;
+  repeated Post posts = 2;
+  int32 page = 3;
+  int32 limit = 4;
+}
+
+message Comment {
+  int64 id = 1;
+  string content = 2;
+  int64 post_id = 3;
+  int64 parent_id = 4;
+  CommentStatus status = 5;
+  string author_name = 6;
+  string author_email = 7;
+  string author_url = 8;
+  int64 created_at = 9;
+  int64 updated_at = 10;
+}
+
+message CreateCommentRequest {
+  int64 user_id = 1;
+  int64 post_id = 2;
+  string content = 3;
+  int64 parent_id = 4;
+}
+
+message CreateCommentResponse {
+  Comment comment = 1;
+}
+
+message ListCommentsRequest {
+  int64 post_id = 1;
+  Pagination pagination = 2;
+  CommentStatus status = 3;
+}
+
+message ListCommentsResponse {
+  int64 total = 1;
+  repeated Comment comments = 2;
+  int32 page = 3;
+  int32 limit = 4;
+}
+
+service BlogService {
+  rpc CreatePost (CreatePostRequest) returns (CreatePostResponse);
+  rpc UpdatePost (UpdatePostRequest) returns (UpdatePostResponse);
+  rpc SoftDeletePost (SoftDeletePostRequest) returns (SoftDeletePostResponse);
+  rpc GetPost (GetPostRequest) returns (GetPostResponse);
+  rpc ListPosts (ListPostsRequest) returns (ListPostsResponse);
+  rpc ListUserPosts (ListUserPostsRequest) returns (ListUserPostsResponse);
+  rpc CreateComment (CreateCommentRequest) returns (CreateCommentResponse);
+  rpc ListComments (ListCommentsRequest) returns (ListCommentsResponse);
+}

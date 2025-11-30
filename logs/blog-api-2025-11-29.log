@@ -1,0 +1,591 @@
+{"@timestamp":"2025-11-29T01:24:03.395+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T01:24:03.397+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T01:24:47.031+08:00","caller":"p2c/p2c.go:195","content":"p2c - conn: 192.168.47.166:8081, load: 5511, reqs: 1","level":"stat"}
+{"@timestamp":"2025-11-29T01:24:47.032+08:00","caller":"clientinterceptors/durationinterceptor.go:35","content":"fail - etcd:/127.0.0.1:2379/user.rpc/user.UserService/Login - email:\"greatlihy11@163.com\" password:\"123456\" - rpc error: code = Unknown desc = invalid credentials","duration":"30.5ms","level":"error","span":"d218979ddeb5906b","trace":"09449e38f7e4153f0d9603e6efcb63a5"}
+{"@timestamp":"2025-11-29T01:24:47.032+08:00","caller":"handler/loghandler.go:169","content":"[HTTP] 500 - POST /user/login - 127.0.0.1:35028 - PostmanRuntime/7.37.3\nPOST /user/login HTTP/1.1\r\nHost: localhost:8888\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate, br\r\nCache-Control: no-cache\r\nConnection: keep-alive\r\nContent-Length: 66\r\nContent-Type: application/json\r\nPostman-Token: c5deb448-fa9b-42d5-bd9f-0e5a506696cd\r\nUser-Agent: PostmanRuntime/7.37.3\r\n\r\n{\r\n\t\"email\"    :\"greatlihy11@163.com\", \r\n\t\"password\"  :\"123456\"\r\n}","duration":"30.9ms","level":"error","span":"d717074ebd52f616","trace":"09449e38f7e4153f0d9603e6efcb63a5"}
+{"@timestamp":"2025-11-29T01:25:03.371+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=3.6Mi, TotalAlloc=8.4Mi, Sys=17.3Mi, NumGC=4","level":"stat"}
+{"@timestamp":"2025-11-29T01:25:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 22, total: 1, pass: 1, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:25:16.226+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/register - 127.0.0.1:37338 - PostmanRuntime/7.37.3","duration":"63.2ms","level":"info","span":"2a242bd60564ac59","trace":"7a40e86a74e9404587cf9d892ed7dac0"}
+{"@timestamp":"2025-11-29T01:25:47.024+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:39016 - PostmanRuntime/7.37.3","duration":"55.4ms","level":"info","span":"cbe73588434b7d45","trace":"c33974129e8e5d9a0efa41240eed4be0"}
+{"@timestamp":"2025-11-29T01:25:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.1/s, drops: 0, avg time: 49.7ms, med: 63.1ms, 90th: 63.1ms, 99th: 63.1ms, 99.9th: 63.1ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:26:03.369+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=4.3Mi, TotalAlloc=11.3Mi, Sys=17.3Mi, NumGC=5","level":"stat"}
+{"@timestamp":"2025-11-29T01:26:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 17, total: 2, pass: 2, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:26:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:27:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=4.9Mi, TotalAlloc=14.3Mi, Sys=17.3Mi, NumGC=6","level":"stat"}
+{"@timestamp":"2025-11-29T01:27:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:27:47.035+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:28:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=5.3Mi, TotalAlloc=17.2Mi, Sys=17.3Mi, NumGC=7","level":"stat"}
+{"@timestamp":"2025-11-29T01:28:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 22, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:28:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:29:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=3.4Mi, TotalAlloc=20.2Mi, Sys=17.3Mi, NumGC=9","level":"stat"}
+{"@timestamp":"2025-11-29T01:29:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:29:25.828+08:00","caller":"p2c/p2c.go:195","content":"p2c - conn: 192.168.47.166:8081, load: 7661, reqs: 3","level":"stat"}
+{"@timestamp":"2025-11-29T01:29:25.828+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/register - 127.0.0.1:55030 - curl/8.5.0","duration":"59.0ms","level":"info","span":"c6ee24601499d804","trace":"7696eb55269c89f755ec439c6cf9c551"}
+{"@timestamp":"2025-11-29T01:29:25.893+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:55034 - curl/8.5.0","duration":"54.4ms","level":"info","span":"afe8f10b91736912","trace":"3673f9dae58e377e62da2970020c2dba"}
+{"@timestamp":"2025-11-29T01:29:25.905+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /user/profile/2 - 127.0.0.1:55040 - curl/8.5.0","duration":"2.5ms","level":"info","span":"e55f7d7e32e7fdba","trace":"843bfe84a0d82768eddc437d9682c9b8"}
+{"@timestamp":"2025-11-29T01:29:25.927+08:00","caller":"p2c/p2c.go:195","content":"p2c - conn: 192.168.47.166:8082, load: 3289, reqs: 1","level":"stat"}
+{"@timestamp":"2025-11-29T01:29:25.927+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /posts - 127.0.0.1:55056 - curl/8.5.0","duration":"11.5ms","level":"info","span":"a8e0f19d508e60b2","trace":"675ee7db24226020e7441bb2c8ac5e6d"}
+{"@timestamp":"2025-11-29T01:29:25.939+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /posts/1 - 127.0.0.1:55070 - curl/8.5.0","duration":"2.2ms","level":"info","span":"0e08fff3138df098","trace":"f72137c82a5973af1b7f5c0841bdc10b"}
+{"@timestamp":"2025-11-29T01:29:25.953+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - PUT /posts/1 - 127.0.0.1:55072 - curl/8.5.0","duration":"5.2ms","level":"info","span":"83fedb297590492a","trace":"81ce562bb8cde3eb5d76246855d9d929"}
+{"@timestamp":"2025-11-29T01:29:25.966+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /posts?status=PUBLISHED&page=1&limit=5 - 127.0.0.1:55074 - curl/8.5.0","duration":"3.0ms","level":"info","span":"c22433424632429e","trace":"c801c46773ea1ccede9beef12b66ebdd"}
+{"@timestamp":"2025-11-29T01:29:25.978+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /users/2/posts?page=1&limit=5&status=PUBLISHED - 127.0.0.1:55080 - curl/8.5.0","duration":"2.3ms","level":"info","span":"5f68d7996889231d","trace":"4f879bba94078e358122e8dc6616f74f"}
+{"@timestamp":"2025-11-29T01:29:25.995+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /comments - 127.0.0.1:55090 - curl/8.5.0","duration":"5.7ms","level":"info","span":"c6edcaa94e3b3b8a","trace":"f52b51948295741b27874624edac564c"}
+{"@timestamp":"2025-11-29T01:29:26.006+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 400 - GET /comments?post_id=1&page=1&limit=10 - 127.0.0.1:55096 - curl/8.5.0","duration":"0.1ms","level":"info","span":"455abb501c4766f5","trace":"79c70708cc5dd8470289d81241637ec2"}
+{"@timestamp":"2025-11-29T01:29:26.016+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - DELETE /comments/1 - 127.0.0.1:55098 - curl/8.5.0","duration":"0.1ms","level":"info","span":"a1bdf4cd153a1834","trace":"28dc27bb82146e413360c6f7c856ff41"}
+{"@timestamp":"2025-11-29T01:29:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.2/s, drops: 0, avg time: 13.2ms, med: 5.1ms, 90th: 58.9ms, 99th: 58.9ms, 99.9th: 58.9ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:29:55.863+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/register - 127.0.0.1:44152 - curl/8.5.0","duration":"58.6ms","level":"info","span":"306491d004ebb9ec","trace":"4832cc11c93f8afde95be4a52a66140e"}
+{"@timestamp":"2025-11-29T01:29:55.928+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:44156 - curl/8.5.0","duration":"54.6ms","level":"info","span":"6ee03160835aad23","trace":"ce9ed8f37976367a9eee9c181b5b05c8"}
+{"@timestamp":"2025-11-29T01:29:55.939+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /user/profile/3 - 127.0.0.1:44164 - curl/8.5.0","duration":"1.4ms","level":"info","span":"22067dbc09abf10d","trace":"8095898cf84d983c8bdcc104816f119a"}
+{"@timestamp":"2025-11-29T01:29:55.953+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /posts - 127.0.0.1:44180 - curl/8.5.0","duration":"3.7ms","level":"info","span":"4c212c3b31da471c","trace":"802a02aea1cf5bb0840caa40750e0b46"}
+{"@timestamp":"2025-11-29T01:29:55.965+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /posts/2 - 127.0.0.1:44192 - curl/8.5.0","duration":"1.4ms","level":"info","span":"40f8afe3006ff05d","trace":"cc9d0bf6ac12f0a9a76efdc5e5efb9a8"}
+{"@timestamp":"2025-11-29T01:29:55.977+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - PUT /posts/2 - 127.0.0.1:44194 - curl/8.5.0","duration":"3.1ms","level":"info","span":"89895ebbdbfc2259","trace":"b5a00e99a172d007e2abe8cd91935e52"}
+{"@timestamp":"2025-11-29T01:29:55.990+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /posts?status=POST_STATUS_PUBLISHED&page=1&limit=5 - 127.0.0.1:44210 - curl/8.5.0","duration":"3.2ms","level":"info","span":"8b0b5ef1b83fdaa1","trace":"f34c6cb3084d29fa9ff19e7fceaa09a4"}
+{"@timestamp":"2025-11-29T01:29:56.003+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /users/3/posts?page=1&limit=5&status=POST_STATUS_PUBLISHED - 127.0.0.1:44218 - curl/8.5.0","duration":"2.6ms","level":"info","span":"53794a444e455b5a","trace":"2fc3595eb2f85b222ce5cfa257959e3c"}
+{"@timestamp":"2025-11-29T01:29:56.017+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /comments - 127.0.0.1:44234 - curl/8.5.0","duration":"3.6ms","level":"info","span":"c13405a2246a4552","trace":"eb4ac3bed91f9948aad7b317282a5bbb"}
+{"@timestamp":"2025-11-29T01:29:56.030+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /comments?post_id=2&page=1&limit=10&status=COMMENT_STATUS_PENDING - 127.0.0.1:44240 - curl/8.5.0","duration":"2.9ms","level":"info","span":"1b381480ef8b4512","trace":"51e31707f5480b1ec4b9c059d17a7f2e"}
+{"@timestamp":"2025-11-29T01:29:56.041+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - DELETE /comments/2 - 127.0.0.1:44242 - curl/8.5.0","duration":"0.2ms","level":"info","span":"e6f9404a10bb7ec9","trace":"e67229eaa3d77ef968126ddff66e3440"}
+{"@timestamp":"2025-11-29T01:30:03.368+08:00","caller":"stat/usage.go:82","content":"CPU: 24m, MEMORY: Alloc=4.5Mi, TotalAlloc=23.9Mi, Sys=17.3Mi, NumGC=10","level":"stat"}
+{"@timestamp":"2025-11-29T01:30:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 24, total: 22, pass: 22, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:30:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.2/s, drops: 0, avg time: 12.2ms, med: 3.1ms, 90th: 58.6ms, 99th: 58.6ms, 99.9th: 58.6ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:31:03.394+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=4.5Mi, TotalAlloc=26.9Mi, Sys=17.3Mi, NumGC=11","level":"stat"}
+{"@timestamp":"2025-11-29T01:31:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:31:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:32:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.0Mi, TotalAlloc=29.9Mi, Sys=17.3Mi, NumGC=12","level":"stat"}
+{"@timestamp":"2025-11-29T01:32:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:32:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:33:03.368+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=6.7Mi, TotalAlloc=32.7Mi, Sys=17.3Mi, NumGC=12","level":"stat"}
+{"@timestamp":"2025-11-29T01:33:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 22, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:33:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:34:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=6.2Mi, TotalAlloc=35.6Mi, Sys=17.3Mi, NumGC=13","level":"stat"}
+{"@timestamp":"2025-11-29T01:34:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:34:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:35:03.368+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=6.0Mi, TotalAlloc=38.6Mi, Sys=17.3Mi, NumGC=14","level":"stat"}
+{"@timestamp":"2025-11-29T01:35:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:35:47.034+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:36:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 67m, MEMORY: Alloc=5.8Mi, TotalAlloc=41.6Mi, Sys=17.3Mi, NumGC=15","level":"stat"}
+{"@timestamp":"2025-11-29T01:36:03.400+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 67, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:36:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:37:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 28m, MEMORY: Alloc=5.3Mi, TotalAlloc=44.5Mi, Sys=17.3Mi, NumGC=16","level":"stat"}
+{"@timestamp":"2025-11-29T01:37:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 28, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:37:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:38:03.371+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.9Mi, TotalAlloc=47.4Mi, Sys=17.3Mi, NumGC=17","level":"stat"}
+{"@timestamp":"2025-11-29T01:38:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:38:47.036+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:39:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 14m, MEMORY: Alloc=4.4Mi, TotalAlloc=50.3Mi, Sys=17.3Mi, NumGC=18","level":"stat"}
+{"@timestamp":"2025-11-29T01:39:03.400+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:39:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:40:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 14m, MEMORY: Alloc=4.2Mi, TotalAlloc=53.4Mi, Sys=17.3Mi, NumGC=19","level":"stat"}
+{"@timestamp":"2025-11-29T01:40:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:40:47.034+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:41:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 27m, MEMORY: Alloc=4.0Mi, TotalAlloc=56.4Mi, Sys=17.3Mi, NumGC=20","level":"stat"}
+{"@timestamp":"2025-11-29T01:41:03.400+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 27, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:41:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:42:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=3.6Mi, TotalAlloc=59.4Mi, Sys=17.3Mi, NumGC=21","level":"stat"}
+{"@timestamp":"2025-11-29T01:42:03.400+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:42:47.034+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:43:03.368+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=6.3Mi, TotalAlloc=62.1Mi, Sys=17.3Mi, NumGC=21","level":"stat"}
+{"@timestamp":"2025-11-29T01:43:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:43:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:44:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=5.8Mi, TotalAlloc=65.0Mi, Sys=17.3Mi, NumGC=22","level":"stat"}
+{"@timestamp":"2025-11-29T01:44:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:44:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:45:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=5.5Mi, TotalAlloc=68.0Mi, Sys=17.3Mi, NumGC=23","level":"stat"}
+{"@timestamp":"2025-11-29T01:45:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:45:47.041+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:46:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 259m, MEMORY: Alloc=5.3Mi, TotalAlloc=71.0Mi, Sys=17.3Mi, NumGC=24","level":"stat"}
+{"@timestamp":"2025-11-29T01:46:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 259, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:46:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:47:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 27m, MEMORY: Alloc=4.9Mi, TotalAlloc=73.9Mi, Sys=17.3Mi, NumGC=25","level":"stat"}
+{"@timestamp":"2025-11-29T01:47:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 27, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:47:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:48:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 52m, MEMORY: Alloc=4.5Mi, TotalAlloc=76.9Mi, Sys=17.3Mi, NumGC=26","level":"stat"}
+{"@timestamp":"2025-11-29T01:48:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 52, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:48:47.039+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:49:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=4.0Mi, TotalAlloc=79.8Mi, Sys=17.3Mi, NumGC=27","level":"stat"}
+{"@timestamp":"2025-11-29T01:49:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:49:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:50:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 40m, MEMORY: Alloc=3.8Mi, TotalAlloc=82.9Mi, Sys=17.3Mi, NumGC=28","level":"stat"}
+{"@timestamp":"2025-11-29T01:50:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 40, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:50:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:51:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 82m, MEMORY: Alloc=3.6Mi, TotalAlloc=85.9Mi, Sys=17.3Mi, NumGC=29","level":"stat"}
+{"@timestamp":"2025-11-29T01:51:03.400+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 82, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:51:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:52:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=6.3Mi, TotalAlloc=88.6Mi, Sys=17.3Mi, NumGC=29","level":"stat"}
+{"@timestamp":"2025-11-29T01:52:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 22, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:52:47.033+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:53:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 30m, MEMORY: Alloc=6.1Mi, TotalAlloc=91.5Mi, Sys=17.3Mi, NumGC=30","level":"stat"}
+{"@timestamp":"2025-11-29T01:53:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 30, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:53:47.035+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:54:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 23m, MEMORY: Alloc=6.0Mi, TotalAlloc=94.4Mi, Sys=17.3Mi, NumGC=31","level":"stat"}
+{"@timestamp":"2025-11-29T01:54:03.403+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 23, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:54:47.035+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:55:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=5.7Mi, TotalAlloc=97.5Mi, Sys=17.3Mi, NumGC=32","level":"stat"}
+{"@timestamp":"2025-11-29T01:55:03.399+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 22, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:55:47.034+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:56:03.371+08:00","caller":"stat/usage.go:82","content":"CPU: 9m, MEMORY: Alloc=5.5Mi, TotalAlloc=100.4Mi, Sys=17.3Mi, NumGC=33","level":"stat"}
+{"@timestamp":"2025-11-29T01:56:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 13, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:56:47.032+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:57:03.366+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=5.2Mi, TotalAlloc=103.3Mi, Sys=17.3Mi, NumGC=34","level":"stat"}
+{"@timestamp":"2025-11-29T01:57:03.400+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:57:47.045+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:58:03.367+08:00","caller":"stat/usage.go:82","content":"CPU: 29m, MEMORY: Alloc=5.0Mi, TotalAlloc=106.3Mi, Sys=17.3Mi, NumGC=35","level":"stat"}
+{"@timestamp":"2025-11-29T01:58:03.398+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 29, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T01:58:47.034+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T01:58:57.986+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T01:58:58.008+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T01:58:58.026+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+{"@timestamp":"2025-11-29T01:58:59.026+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+nohup: 忽略输入
+{"@timestamp":"2025-11-29T02:27:52.705+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T02:27:52.708+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T02:28:07.776+08:00","caller":"p2c/p2c.go:195","content":"p2c - conn: 192.168.47.166:8081, load: 7793, reqs: 1","level":"stat"}
+{"@timestamp":"2025-11-29T02:28:07.777+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/register - 127.0.0.1:41226 - curl/8.5.0","duration":"61.2ms","level":"info","span":"f056ed7cdfd43dbc","trace":"642a3c13e2b75f186d40f6f24809c7a0"}
+{"@timestamp":"2025-11-29T02:28:07.845+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:41230 - curl/8.5.0","duration":"57.0ms","level":"info","span":"c3195b8d36fb7545","trace":"cf3b10068d6708613269f9d987358fe3"}
+{"@timestamp":"2025-11-29T02:28:07.857+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /user/profile/4 - 127.0.0.1:41246 - curl/8.5.0","duration":"1.9ms","level":"info","span":"b14b112553df8a53","trace":"fcd075025b0a942f88037a5ab002a456"}
+{"@timestamp":"2025-11-29T02:28:07.874+08:00","caller":"p2c/p2c.go:195","content":"p2c - conn: 192.168.47.166:8082, load: 2471, reqs: 1","level":"stat"}
+{"@timestamp":"2025-11-29T02:28:07.874+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /posts - 127.0.0.1:41258 - curl/8.5.0","duration":"6.8ms","level":"info","span":"dcf693bf90c7b6db","trace":"0c34cbd056e94bc08d5d16297ad9598f"}
+{"@timestamp":"2025-11-29T02:28:07.888+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /posts/3 - 127.0.0.1:41270 - curl/8.5.0","duration":"2.5ms","level":"info","span":"8c4e87e71999de17","trace":"828d575f35ba67ffc8018c94337c7fe5"}
+{"@timestamp":"2025-11-29T02:28:07.901+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - PUT /posts/3 - 127.0.0.1:41276 - curl/8.5.0","duration":"3.6ms","level":"info","span":"a3e14780e5e38af0","trace":"b11f08e1a02da69e99565b5d14603c69"}
+{"@timestamp":"2025-11-29T02:28:07.915+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /posts?status=POST_STATUS_PUBLISHED&page=1&limit=5 - 127.0.0.1:41286 - curl/8.5.0","duration":"3.8ms","level":"info","span":"fdbeaa4b98104a29","trace":"12b0959e67c979fb4088128ee1a83e68"}
+{"@timestamp":"2025-11-29T02:28:07.928+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /users/4/posts?page=1&limit=5&status=POST_STATUS_PUBLISHED - 127.0.0.1:41290 - curl/8.5.0","duration":"4.3ms","level":"info","span":"4ec17aa7f768f403","trace":"ac401668695171c237f16adbab4c11ed"}
+{"@timestamp":"2025-11-29T02:28:07.944+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /comments - 127.0.0.1:41296 - curl/8.5.0","duration":"5.8ms","level":"info","span":"23f4b2f9397bf2f2","trace":"0cc674843e1994654b0040cfa805f919"}
+{"@timestamp":"2025-11-29T02:28:07.958+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - GET /comments?post_id=3&page=1&limit=10&status=COMMENT_STATUS_PENDING - 127.0.0.1:55770 - curl/8.5.0","duration":"3.0ms","level":"info","span":"5fcbae7bdfc8f826","trace":"f63b4c1be17a1dc6a4bf13ff8ceaad00"}
+{"@timestamp":"2025-11-29T02:28:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=5.6Mi, TotalAlloc=8.7Mi, Sys=17.6Mi, NumGC=3","level":"stat"}
+{"@timestamp":"2025-11-29T02:28:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 15, total: 10, pass: 10, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:29:07.779+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.2/s, drops: 0, avg time: 14.9ms, med: 4.2ms, 90th: 61.1ms, 99th: 61.1ms, 99.9th: 61.1ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:29:34.787+08:00","caller":"p2c/p2c.go:195","content":"p2c - conn: 192.168.47.166:8081, load: 7291, reqs: 3","level":"stat"}
+{"@timestamp":"2025-11-29T02:29:34.788+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:40954 - PostmanRuntime/7.37.3","duration":"53.5ms","level":"info","span":"189bb2d1c7ea9255","trace":"68d6c673bc254e63b4f48e6f160298d6"}
+{"@timestamp":"2025-11-29T02:29:37.643+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:40968 - PostmanRuntime/7.37.3","duration":"53.6ms","level":"info","span":"5e2fd1bae44a1132","trace":"d3abe4ac6a2eaad36c8f3508d5efe37e"}
+{"@timestamp":"2025-11-29T02:29:39.024+08:00","caller":"handler/loghandler.go:167","content":"[HTTP] 200 - POST /user/login - 127.0.0.1:40968 - PostmanRuntime/7.37.3","duration":"53.8ms","level":"info","span":"1b58d8ee930d44e3","trace":"0f824c8f1e81ffc2a804c32c4a4039a7"}
+{"@timestamp":"2025-11-29T02:29:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=3.8Mi, TotalAlloc=12.0Mi, Sys=17.6Mi, NumGC=5","level":"stat"}
+{"@timestamp":"2025-11-29T02:29:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 3, pass: 3, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:30:07.780+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.1/s, drops: 0, avg time: 53.3ms, med: 53.8ms, 90th: 53.8ms, 99th: 53.8ms, 99.9th: 53.8ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:30:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 18m, MEMORY: Alloc=3.9Mi, TotalAlloc=14.9Mi, Sys=17.6Mi, NumGC=6","level":"stat"}
+{"@timestamp":"2025-11-29T02:30:52.709+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 18, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:31:07.777+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:31:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=4.0Mi, TotalAlloc=17.8Mi, Sys=17.6Mi, NumGC=7","level":"stat"}
+{"@timestamp":"2025-11-29T02:31:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:32:07.780+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:32:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 32m, MEMORY: Alloc=4.2Mi, TotalAlloc=20.7Mi, Sys=17.6Mi, NumGC=8","level":"stat"}
+{"@timestamp":"2025-11-29T02:32:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 32, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:33:07.790+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:33:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.5Mi, TotalAlloc=23.6Mi, Sys=17.6Mi, NumGC=9","level":"stat"}
+{"@timestamp":"2025-11-29T02:33:52.712+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:34:07.781+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:34:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=4.7Mi, TotalAlloc=26.6Mi, Sys=17.6Mi, NumGC=10","level":"stat"}
+{"@timestamp":"2025-11-29T02:34:52.709+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:35:07.780+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:35:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 26m, MEMORY: Alloc=4.9Mi, TotalAlloc=29.6Mi, Sys=17.6Mi, NumGC=11","level":"stat"}
+{"@timestamp":"2025-11-29T02:35:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 26, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:36:07.778+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:36:52.687+08:00","caller":"stat/usage.go:82","content":"CPU: 13m, MEMORY: Alloc=5.0Mi, TotalAlloc=32.4Mi, Sys=17.6Mi, NumGC=12","level":"stat"}
+{"@timestamp":"2025-11-29T02:36:52.709+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 13, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:37:07.788+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:37:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 23m, MEMORY: Alloc=5.2Mi, TotalAlloc=35.4Mi, Sys=17.6Mi, NumGC=13","level":"stat"}
+{"@timestamp":"2025-11-29T02:37:52.723+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 23, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:38:07.777+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:38:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 26m, MEMORY: Alloc=5.1Mi, TotalAlloc=38.3Mi, Sys=17.6Mi, NumGC=14","level":"stat"}
+{"@timestamp":"2025-11-29T02:38:52.709+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 26, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:39:07.778+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:39:52.684+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=5.0Mi, TotalAlloc=41.3Mi, Sys=17.6Mi, NumGC=15","level":"stat"}
+{"@timestamp":"2025-11-29T02:39:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:40:07.777+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:40:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 14m, MEMORY: Alloc=4.8Mi, TotalAlloc=44.3Mi, Sys=17.6Mi, NumGC=16","level":"stat"}
+{"@timestamp":"2025-11-29T02:40:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:41:07.779+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:41:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=4.5Mi, TotalAlloc=47.2Mi, Sys=17.6Mi, NumGC=17","level":"stat"}
+{"@timestamp":"2025-11-29T02:41:52.709+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:42:07.778+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:42:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.3Mi, TotalAlloc=50.1Mi, Sys=17.6Mi, NumGC=18","level":"stat"}
+{"@timestamp":"2025-11-29T02:42:52.712+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:43:07.777+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:43:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.2Mi, TotalAlloc=53.1Mi, Sys=17.6Mi, NumGC=19","level":"stat"}
+{"@timestamp":"2025-11-29T02:43:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:44:07.781+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:44:52.684+08:00","caller":"stat/usage.go:82","content":"CPU: 14m, MEMORY: Alloc=4.0Mi, TotalAlloc=56.1Mi, Sys=17.6Mi, NumGC=20","level":"stat"}
+{"@timestamp":"2025-11-29T02:44:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:45:07.777+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:45:52.685+08:00","caller":"stat/usage.go:82","content":"CPU: 32m, MEMORY: Alloc=3.9Mi, TotalAlloc=59.0Mi, Sys=17.6Mi, NumGC=21","level":"stat"}
+{"@timestamp":"2025-11-29T02:45:52.710+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 32, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:46:07.777+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:46:52.686+08:00","caller":"stat/usage.go:82","content":"CPU: 106m, MEMORY: Alloc=3.7Mi, TotalAlloc=62.0Mi, Sys=17.6Mi, NumGC=22","level":"stat"}
+{"@timestamp":"2025-11-29T02:46:52.711+08:00","caller":"load/sheddingstat.go:61","content":"(api) shedding_stat [1m], cpu: 106, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T02:47:07.778+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T02:47:28.645+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+{"@timestamp":"2025-11-29T02:47:29.646+08:00","caller":"stat/metrics.go:210","content":"(blog-api) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+2025/11/29 03:16:54 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+Name: blog-api
+Host: 0.0.0.0
+Port: 8888
+BlogRpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+UserRpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+JwtAuth:
+  AccessSecret: zxzxczcasda
+  AccessExpire: 604800
+
+2025/11/29 03:16:54 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T03:16:54.576+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+2025/11/29 03:16:57 rpc dial: etcd://127.0.0.1:2379/blog.rpc, error: context deadline exceeded, make sure rpc service "blog.rpc" is already started
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/home/lhy/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.10.linux-amd64/src/runtime/debug/stack.go:26 +0x5e
+github.com/zeromicro/go-zero/core/logx.Must({0x2221620?, 0xc0003280b0?})
+	/home/lhy/go/pkg/mod/github.com/zeromicro/go-zero@v1.9.3/core/logx/logs.go:237 +0x4e
+github.com/zeromicro/go-zero/zrpc.MustNewClient({{{0xc0003a31e0, 0x1, 0x1}, {0xc0003b68e0, 0x8}, 0x0, {0x0, 0x0}, {0x0, 0x0}, ...}, ...}, ...)
+	/home/lhy/go/pkg/mod/github.com/zeromicro/go-zero@v1.9.3/zrpc/client.go:52 +0x65
+blog.io/api/blog/internal/svc.NewServiceContext({{{{0x0, 0x0}, {{...}, {...}, {...}, {...}, {...}, {...}, 0x0, 0x0, ...}, ...}, ...}, ...})
+	/home/lhy/codespace/gozero-blog-system/api/blog/internal/svc/servicecontext.go:22 +0x47
+main.main()
+	/home/lhy/codespace/gozero-blog-system/api/blog/blog.go:45 +0x3d4
+{"@timestamp":"2025-11-29T03:16:57.573+08:00","content":"rpc dial: etcd://127.0.0.1:2379/blog.rpc, error: context deadline exceeded, make sure rpc service \"blog.rpc\" is already started\n\ngoroutine 1 [running]:\nruntime/debug.Stack()\n\t/home/lhy/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.10.linux-amd64/src/runtime/debug/stack.go:26 +0x5e\ngithub.com/zeromicro/go-zero/core/logx.Must({0x2221620?, 0xc0003280b0?})\n\t/home/lhy/go/pkg/mod/github.com/zeromicro/go-zero@v1.9.3/core/logx/logs.go:237 +0x4e\ngithub.com/zeromicro/go-zero/zrpc.MustNewClient({{{0xc0003a31e0, 0x1, 0x1}, {0xc0003b68e0, 0x8}, 0x0, {0x0, 0x0}, {0x0, 0x0}, ...}, ...}, ...)\n\t/home/lhy/go/pkg/mod/github.com/zeromicro/go-zero@v1.9.3/zrpc/client.go:52 +0x65\nblog.io/api/blog/internal/svc.NewServiceContext({{{{0x0, 0x0}, {{...}, {...}, {...}, {...}, {...}, {...}, 0x0, 0x0, ...}, ...}, ...}, ...})\n\t/home/lhy/codespace/gozero-blog-system/api/blog/internal/svc/servicecontext.go:22 +0x47\nmain.main()\n\t/home/lhy/codespace/gozero-blog-system/api/blog/blog.go:45 +0x3d4\n","level":"fatal"}
+2025/11/29 03:24:24 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+Name: blog-api
+Host: 0.0.0.0
+Port: 8888
+BlogRpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+UserRpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+JwtAuth:
+  AccessSecret: zxzxczcasda
+  AccessExpire: 604800
+
+2025/11/29 03:24:24 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T03:24:24.188+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T03:35:39.172+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T03:35:39.192+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T03:35:39.211+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 03:35:43 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 03:35:43 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T03:35:43.181+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T03:50:40.847+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T03:50:40.869+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T03:50:40.888+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 03:50:50 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 03:50:50 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T03:50:50.218+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T03:57:41.374+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T03:57:41.394+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T03:57:41.417+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 03:57:43 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 03:57:43 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T03:57:43.077+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T04:06:27.254+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:06:27.272+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:06:27.294+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:06:35 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+Name: blog-api
+Host: 0.0.0.0
+Port: 8888
+BlogRpc:
+  Etcd:
+    Hosts:
+      - 127.0.0.1:2379
+    Key: blog.rpc
+UserRpc:
+  Etcd:
+    Hosts:
+      - 127.0.0.1:2379
+    Key: user.rpc
+JwtAuth:
+  AccessSecret: zxzxczcasda
+  AccessExpire: 604800
+
+2025/11/29 04:06:35 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:06:35.540+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:06:35.541+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:09:34.931+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:09:36 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:09:36 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:09:36.610+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:09:36.613+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:11:31.852+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:11:33 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:11:33 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:11:33.532+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:11:33.532+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:13:39.137+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:13:40 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:13:40 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:13:40.809+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:13:40.810+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:16:55.440+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:16:57 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:16:57 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:16:57.108+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:16:57.109+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:18:13.071+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:18:14 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:18:14 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:18:14.744+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:18:14.745+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:20:57.208+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:21:05 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:21:05 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:21:05.609+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:21:05.612+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T04:22:43.638+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:22:43.658+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:22:43.676+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:22:51 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:22:51 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:22:51.844+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:22:51.847+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at :0...
+{"@timestamp":"2025-11-29T04:26:02.149+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 04:26:10 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 04:26:10 Successfully loaded config from etcd
+{"@timestamp":"2025-11-29T04:26:10.273+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+{"@timestamp":"2025-11-29T04:26:10.277+08:00","caller":"internal/discovbuilder.go:35","content":"bad resolver state","level":"error"}
+Starting server at 0.0.0.0:8888...
+{"@timestamp":"2025-11-29T13:37:38.734+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+2025/11/29 13:38:37 Attempting to load config from etcd: hosts=127.0.0.1:2379, key=/config/blog-api
+DEBUG: Config content from etcd:
+name: blog-api
+host: 0.0.0.0
+port: 8888
+blogrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: blog.rpc
+userrpc:
+  etcd:
+    hosts:
+      - 127.0.0.1:2379
+    key: user.rpc
+jwtauth:
+  accesssecret: zxzxczcasda
+  accessexpire: 604800
+
+2025/11/29 13:38:37 Successfully loaded config from etcd
+Starting server at 0.0.0.0:8888...

@@ -1,0 +1,383 @@
+Starting rpc server at 0.0.0.0:8081...
+{"@timestamp":"2025-11-28T22:15:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=4.3Mi, TotalAlloc=9.0Mi, Sys=17.8Mi, NumGC=4","level":"stat"}
+{"@timestamp":"2025-11-28T22:15:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:16:16.222+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.9Mi, TotalAlloc=12.0Mi, Sys=17.8Mi, NumGC=5","level":"stat"}
+{"@timestamp":"2025-11-28T22:16:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:17:00.993+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:38138 - /user.UserService/Register - {\"username\":\"tester_1764339420\",\"email\":\"tester_1764339420@example.com\",\"password\":\"Passw0rd!\",\"first_name\":\"Test\",\"last_name\":\"User\"}","duration":"0.0ms","level":"info","span":"e517debc20a593e8","trace":"0f8cc9d9e295757fdeddbb9e54691b90"}
+{"@timestamp":"2025-11-28T22:17:01.017+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:38138 - /user.UserService/Login - {\"email\":\"tester_1764339420@example.com\",\"password\":\"Passw0rd!\"}","duration":"0.0ms","level":"info","span":"76b4eae33f74f0ad","trace":"40efa9a386a9e0da6186e2b216d40562"}
+{"@timestamp":"2025-11-28T22:17:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 23m, MEMORY: Alloc=5.5Mi, TotalAlloc=15.0Mi, Sys=17.8Mi, NumGC=6","level":"stat"}
+{"@timestamp":"2025-11-28T22:17:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 23, total: 2, pass: 2, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:18:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:18:03.446+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:38138 - /user.UserService/Register - {\"username\":\"tester_1764339483\",\"email\":\"tester_1764339483@example.com\",\"password\":\"Passw0rd!\",\"first_name\":\"Test\",\"last_name\":\"User\"}","duration":"0.0ms","level":"info","span":"22269ba3343d0e66","trace":"bf66b5824a3de151c7fa62156f0c02f7"}
+{"@timestamp":"2025-11-28T22:18:03.465+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:38138 - /user.UserService/Login - {\"email\":\"tester_1764339483@example.com\",\"password\":\"Passw0rd!\"}","duration":"0.0ms","level":"info","span":"c930e266d1e9cd00","trace":"73482a76fd022b2b511c68b9fff00997"}
+{"@timestamp":"2025-11-28T22:18:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 24m, MEMORY: Alloc=6.2Mi, TotalAlloc=17.9Mi, Sys=17.8Mi, NumGC=7","level":"stat"}
+{"@timestamp":"2025-11-28T22:18:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 24, total: 2, pass: 2, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:19:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:19:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=6.1Mi, TotalAlloc=21.0Mi, Sys=17.8Mi, NumGC=8","level":"stat"}
+{"@timestamp":"2025-11-28T22:19:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:20:01.001+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:20:16.222+08:00","caller":"stat/usage.go:82","content":"CPU: 26m, MEMORY: Alloc=5.7Mi, TotalAlloc=23.9Mi, Sys=17.8Mi, NumGC=9","level":"stat"}
+{"@timestamp":"2025-11-28T22:20:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 26, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:21:00.995+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:21:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 31m, MEMORY: Alloc=5.4Mi, TotalAlloc=27.0Mi, Sys=17.8Mi, NumGC=10","level":"stat"}
+{"@timestamp":"2025-11-28T22:21:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 31, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:22:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:22:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 0m, MEMORY: Alloc=5.1Mi, TotalAlloc=29.9Mi, Sys=17.8Mi, NumGC=11","level":"stat"}
+{"@timestamp":"2025-11-28T22:22:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 0, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:23:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:23:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 185m, MEMORY: Alloc=4.9Mi, TotalAlloc=33.0Mi, Sys=17.8Mi, NumGC=12","level":"stat"}
+{"@timestamp":"2025-11-28T22:23:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 185, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:24:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:24:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=4.4Mi, TotalAlloc=36.0Mi, Sys=17.8Mi, NumGC=13","level":"stat"}
+{"@timestamp":"2025-11-28T22:24:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:25:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:25:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 13m, MEMORY: Alloc=4.0Mi, TotalAlloc=39.1Mi, Sys=17.8Mi, NumGC=14","level":"stat"}
+{"@timestamp":"2025-11-28T22:25:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 13, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:26:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:26:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=3.7Mi, TotalAlloc=42.1Mi, Sys=17.8Mi, NumGC=15","level":"stat"}
+{"@timestamp":"2025-11-28T22:26:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:27:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:27:16.221+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=6.5Mi, TotalAlloc=44.9Mi, Sys=17.8Mi, NumGC=15","level":"stat"}
+{"@timestamp":"2025-11-28T22:27:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:28:00.996+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:28:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=6.2Mi, TotalAlloc=47.9Mi, Sys=17.8Mi, NumGC=16","level":"stat"}
+{"@timestamp":"2025-11-28T22:28:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:29:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:29:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:29:16.234+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=5.9Mi, TotalAlloc=50.9Mi, Sys=17.8Mi, NumGC=17","level":"stat"}
+{"@timestamp":"2025-11-28T22:30:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:30:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=5.6Mi, TotalAlloc=54.0Mi, Sys=17.8Mi, NumGC=18","level":"stat"}
+{"@timestamp":"2025-11-28T22:30:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:31:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:31:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=5.1Mi, TotalAlloc=56.9Mi, Sys=17.8Mi, NumGC=19","level":"stat"}
+{"@timestamp":"2025-11-28T22:31:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:32:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:32:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=4.8Mi, TotalAlloc=60.0Mi, Sys=17.8Mi, NumGC=20","level":"stat"}
+{"@timestamp":"2025-11-28T22:32:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:33:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:33:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 27m, MEMORY: Alloc=4.5Mi, TotalAlloc=62.9Mi, Sys=17.8Mi, NumGC=21","level":"stat"}
+{"@timestamp":"2025-11-28T22:33:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 27, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:34:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:34:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=4.2Mi, TotalAlloc=66.0Mi, Sys=17.8Mi, NumGC=22","level":"stat"}
+{"@timestamp":"2025-11-28T22:34:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:35:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:35:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=3.8Mi, TotalAlloc=69.1Mi, Sys=17.8Mi, NumGC=23","level":"stat"}
+{"@timestamp":"2025-11-28T22:35:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:36:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:36:16.220+08:00","caller":"stat/usage.go:82","content":"CPU: 27m, MEMORY: Alloc=6.6Mi, TotalAlloc=71.9Mi, Sys=17.8Mi, NumGC=23","level":"stat"}
+{"@timestamp":"2025-11-28T22:36:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 27, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:37:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:37:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=6.2Mi, TotalAlloc=74.9Mi, Sys=17.8Mi, NumGC=24","level":"stat"}
+{"@timestamp":"2025-11-28T22:37:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:38:00.998+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:38:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=5.8Mi, TotalAlloc=78.0Mi, Sys=17.8Mi, NumGC=25","level":"stat"}
+{"@timestamp":"2025-11-28T22:38:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:39:00.995+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:39:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=5.5Mi, TotalAlloc=80.9Mi, Sys=17.8Mi, NumGC=26","level":"stat"}
+{"@timestamp":"2025-11-28T22:39:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:40:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:40:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 24m, MEMORY: Alloc=5.1Mi, TotalAlloc=84.0Mi, Sys=17.8Mi, NumGC=27","level":"stat"}
+{"@timestamp":"2025-11-28T22:40:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 24, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:41:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:41:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.7Mi, TotalAlloc=87.0Mi, Sys=17.8Mi, NumGC=28","level":"stat"}
+{"@timestamp":"2025-11-28T22:41:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:42:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:42:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=4.3Mi, TotalAlloc=89.9Mi, Sys=17.8Mi, NumGC=29","level":"stat"}
+{"@timestamp":"2025-11-28T22:42:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:43:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:43:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 24m, MEMORY: Alloc=4.0Mi, TotalAlloc=93.0Mi, Sys=17.8Mi, NumGC=30","level":"stat"}
+{"@timestamp":"2025-11-28T22:43:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 24, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:44:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:44:16.220+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=3.7Mi, TotalAlloc=96.1Mi, Sys=17.8Mi, NumGC=31","level":"stat"}
+{"@timestamp":"2025-11-28T22:44:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:45:01.003+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:45:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=6.5Mi, TotalAlloc=98.9Mi, Sys=17.8Mi, NumGC=31","level":"stat"}
+{"@timestamp":"2025-11-28T22:45:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:46:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:46:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 24m, MEMORY: Alloc=6.2Mi, TotalAlloc=101.9Mi, Sys=17.8Mi, NumGC=32","level":"stat"}
+{"@timestamp":"2025-11-28T22:46:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 24, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:47:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:47:16.220+08:00","caller":"stat/usage.go:82","content":"CPU: 25m, MEMORY: Alloc=5.7Mi, TotalAlloc=104.9Mi, Sys=17.8Mi, NumGC=33","level":"stat"}
+{"@timestamp":"2025-11-28T22:47:16.237+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 23, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:48:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:48:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 25m, MEMORY: Alloc=5.2Mi, TotalAlloc=107.8Mi, Sys=17.8Mi, NumGC=34","level":"stat"}
+{"@timestamp":"2025-11-28T22:48:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 25, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:49:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:49:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 23m, MEMORY: Alloc=4.8Mi, TotalAlloc=110.9Mi, Sys=17.8Mi, NumGC=35","level":"stat"}
+{"@timestamp":"2025-11-28T22:49:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 22, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:50:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:50:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.5Mi, TotalAlloc=113.9Mi, Sys=17.8Mi, NumGC=36","level":"stat"}
+{"@timestamp":"2025-11-28T22:50:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:51:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:51:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.1Mi, TotalAlloc=116.9Mi, Sys=17.8Mi, NumGC=37","level":"stat"}
+{"@timestamp":"2025-11-28T22:51:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:52:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:52:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=3.8Mi, TotalAlloc=119.9Mi, Sys=17.8Mi, NumGC=38","level":"stat"}
+{"@timestamp":"2025-11-28T22:52:16.238+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:53:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:53:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 25m, MEMORY: Alloc=3.5Mi, TotalAlloc=123.0Mi, Sys=17.8Mi, NumGC=39","level":"stat"}
+{"@timestamp":"2025-11-28T22:53:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 25, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:54:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:54:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=6.2Mi, TotalAlloc=125.7Mi, Sys=17.8Mi, NumGC=39","level":"stat"}
+{"@timestamp":"2025-11-28T22:54:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 21, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:55:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:55:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=6.0Mi, TotalAlloc=128.8Mi, Sys=17.8Mi, NumGC=40","level":"stat"}
+{"@timestamp":"2025-11-28T22:55:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:56:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:56:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 7m, MEMORY: Alloc=5.6Mi, TotalAlloc=131.7Mi, Sys=17.8Mi, NumGC=41","level":"stat"}
+{"@timestamp":"2025-11-28T22:56:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 7, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:57:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:57:16.269+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 10, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:57:16.269+08:00","caller":"stat/usage.go:82","content":"CPU: 9m, MEMORY: Alloc=5.2Mi, TotalAlloc=134.7Mi, Sys=17.8Mi, NumGC=42","level":"stat"}
+{"@timestamp":"2025-11-28T22:58:00.999+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:58:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 6m, MEMORY: Alloc=4.9Mi, TotalAlloc=137.7Mi, Sys=17.8Mi, NumGC=43","level":"stat"}
+{"@timestamp":"2025-11-28T22:58:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 6, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T22:59:00.997+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T22:59:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=4.6Mi, TotalAlloc=140.7Mi, Sys=17.8Mi, NumGC=44","level":"stat"}
+{"@timestamp":"2025-11-28T22:59:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:00:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:00:16.222+08:00","caller":"stat/usage.go:82","content":"CPU: 8m, MEMORY: Alloc=4.2Mi, TotalAlloc=143.7Mi, Sys=17.8Mi, NumGC=45","level":"stat"}
+{"@timestamp":"2025-11-28T23:00:16.245+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 7, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:01:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:01:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 6m, MEMORY: Alloc=3.9Mi, TotalAlloc=146.7Mi, Sys=17.8Mi, NumGC=46","level":"stat"}
+{"@timestamp":"2025-11-28T23:01:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 6, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:02:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:02:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=3.6Mi, TotalAlloc=149.8Mi, Sys=17.8Mi, NumGC=47","level":"stat"}
+{"@timestamp":"2025-11-28T23:02:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:03:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:03:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=6.4Mi, TotalAlloc=152.6Mi, Sys=17.8Mi, NumGC=47","level":"stat"}
+{"@timestamp":"2025-11-28T23:03:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:04:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:04:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 6m, MEMORY: Alloc=6.2Mi, TotalAlloc=155.6Mi, Sys=17.8Mi, NumGC=48","level":"stat"}
+{"@timestamp":"2025-11-28T23:04:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 6, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:05:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:05:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=5.7Mi, TotalAlloc=158.5Mi, Sys=17.8Mi, NumGC=49","level":"stat"}
+{"@timestamp":"2025-11-28T23:05:16.240+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:06:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:06:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 10m, MEMORY: Alloc=5.6Mi, TotalAlloc=161.6Mi, Sys=17.8Mi, NumGC=50","level":"stat"}
+{"@timestamp":"2025-11-28T23:06:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 10, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:07:00.999+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:07:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 12m, MEMORY: Alloc=5.2Mi, TotalAlloc=164.6Mi, Sys=17.8Mi, NumGC=51","level":"stat"}
+{"@timestamp":"2025-11-28T23:07:16.237+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:08:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:08:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=4.9Mi, TotalAlloc=167.6Mi, Sys=17.8Mi, NumGC=52","level":"stat"}
+{"@timestamp":"2025-11-28T23:08:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:09:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:09:16.235+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=4.5Mi, TotalAlloc=170.5Mi, Sys=17.8Mi, NumGC=53","level":"stat"}
+{"@timestamp":"2025-11-28T23:09:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:10:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:10:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 10m, MEMORY: Alloc=4.2Mi, TotalAlloc=173.6Mi, Sys=17.8Mi, NumGC=54","level":"stat"}
+{"@timestamp":"2025-11-28T23:10:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 10, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:11:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:11:16.220+08:00","caller":"stat/usage.go:82","content":"CPU: 6m, MEMORY: Alloc=3.8Mi, TotalAlloc=176.6Mi, Sys=17.8Mi, NumGC=55","level":"stat"}
+{"@timestamp":"2025-11-28T23:11:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 6, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:12:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:12:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 9m, MEMORY: Alloc=3.6Mi, TotalAlloc=179.6Mi, Sys=17.8Mi, NumGC=56","level":"stat"}
+{"@timestamp":"2025-11-28T23:12:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 9, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:13:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:13:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=6.4Mi, TotalAlloc=182.4Mi, Sys=17.8Mi, NumGC=56","level":"stat"}
+{"@timestamp":"2025-11-28T23:13:16.241+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:14:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:14:16.240+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 7, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:14:16.240+08:00","caller":"stat/usage.go:82","content":"CPU: 7m, MEMORY: Alloc=6.1Mi, TotalAlloc=185.4Mi, Sys=17.8Mi, NumGC=57","level":"stat"}
+{"@timestamp":"2025-11-28T23:15:01.007+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:15:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 9m, MEMORY: Alloc=5.7Mi, TotalAlloc=188.4Mi, Sys=17.8Mi, NumGC=58","level":"stat"}
+{"@timestamp":"2025-11-28T23:15:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 9, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:16:00.997+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:16:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 8m, MEMORY: Alloc=5.6Mi, TotalAlloc=191.4Mi, Sys=17.8Mi, NumGC=59","level":"stat"}
+{"@timestamp":"2025-11-28T23:16:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 8, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:17:01.000+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:17:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=5.5Mi, TotalAlloc=194.4Mi, Sys=17.8Mi, NumGC=60","level":"stat"}
+{"@timestamp":"2025-11-28T23:17:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 4, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:18:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:18:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=5.3Mi, TotalAlloc=197.3Mi, Sys=17.8Mi, NumGC=61","level":"stat"}
+{"@timestamp":"2025-11-28T23:18:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:19:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:19:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 12m, MEMORY: Alloc=5.3Mi, TotalAlloc=200.4Mi, Sys=17.8Mi, NumGC=62","level":"stat"}
+{"@timestamp":"2025-11-28T23:19:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:20:00.995+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:20:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 8m, MEMORY: Alloc=5.3Mi, TotalAlloc=203.4Mi, Sys=17.8Mi, NumGC=63","level":"stat"}
+{"@timestamp":"2025-11-28T23:20:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 8, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:21:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:21:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=5.1Mi, TotalAlloc=206.3Mi, Sys=17.8Mi, NumGC=64","level":"stat"}
+{"@timestamp":"2025-11-28T23:21:16.238+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:22:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:22:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 12m, MEMORY: Alloc=4.9Mi, TotalAlloc=209.3Mi, Sys=17.8Mi, NumGC=65","level":"stat"}
+{"@timestamp":"2025-11-28T23:22:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:23:01.003+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:23:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 12m, MEMORY: Alloc=4.8Mi, TotalAlloc=212.3Mi, Sys=17.8Mi, NumGC=66","level":"stat"}
+{"@timestamp":"2025-11-28T23:23:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:24:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:24:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 3m, MEMORY: Alloc=4.7Mi, TotalAlloc=215.3Mi, Sys=17.8Mi, NumGC=67","level":"stat"}
+{"@timestamp":"2025-11-28T23:24:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 3, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:25:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:25:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 10m, MEMORY: Alloc=4.6Mi, TotalAlloc=218.3Mi, Sys=17.8Mi, NumGC=68","level":"stat"}
+{"@timestamp":"2025-11-28T23:25:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:26:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:26:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 13m, MEMORY: Alloc=4.5Mi, TotalAlloc=221.3Mi, Sys=17.8Mi, NumGC=69","level":"stat"}
+{"@timestamp":"2025-11-28T23:26:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 13, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:27:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:27:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 8m, MEMORY: Alloc=4.4Mi, TotalAlloc=224.2Mi, Sys=17.8Mi, NumGC=70","level":"stat"}
+{"@timestamp":"2025-11-28T23:27:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 8, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:28:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:28:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 8m, MEMORY: Alloc=4.2Mi, TotalAlloc=227.2Mi, Sys=17.8Mi, NumGC=71","level":"stat"}
+{"@timestamp":"2025-11-28T23:28:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 8, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:29:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:29:16.222+08:00","caller":"stat/usage.go:82","content":"CPU: 4m, MEMORY: Alloc=4.1Mi, TotalAlloc=230.2Mi, Sys=17.8Mi, NumGC=72","level":"stat"}
+{"@timestamp":"2025-11-28T23:29:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 4, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:30:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:30:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 10m, MEMORY: Alloc=3.8Mi, TotalAlloc=233.3Mi, Sys=17.8Mi, NumGC=73","level":"stat"}
+{"@timestamp":"2025-11-28T23:30:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 10, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:31:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:31:16.220+08:00","caller":"stat/usage.go:82","content":"CPU: 6m, MEMORY: Alloc=6.7Mi, TotalAlloc=236.1Mi, Sys=17.8Mi, NumGC=73","level":"stat"}
+{"@timestamp":"2025-11-28T23:31:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 6, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:32:00.995+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:32:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=6.3Mi, TotalAlloc=239.1Mi, Sys=17.8Mi, NumGC=74","level":"stat"}
+{"@timestamp":"2025-11-28T23:32:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:33:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:33:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 14m, MEMORY: Alloc=5.9Mi, TotalAlloc=242.1Mi, Sys=17.8Mi, NumGC=75","level":"stat"}
+{"@timestamp":"2025-11-28T23:33:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:34:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:34:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=5.4Mi, TotalAlloc=245.1Mi, Sys=17.8Mi, NumGC=76","level":"stat"}
+{"@timestamp":"2025-11-28T23:34:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:35:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:35:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=5.1Mi, TotalAlloc=248.1Mi, Sys=17.8Mi, NumGC=77","level":"stat"}
+{"@timestamp":"2025-11-28T23:35:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:36:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:36:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 4m, MEMORY: Alloc=4.7Mi, TotalAlloc=251.1Mi, Sys=17.8Mi, NumGC=78","level":"stat"}
+{"@timestamp":"2025-11-28T23:36:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 4, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:37:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:37:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 9m, MEMORY: Alloc=4.3Mi, TotalAlloc=254.1Mi, Sys=17.8Mi, NumGC=79","level":"stat"}
+{"@timestamp":"2025-11-28T23:37:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 8, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:38:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:38:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=4.0Mi, TotalAlloc=257.1Mi, Sys=17.8Mi, NumGC=80","level":"stat"}
+{"@timestamp":"2025-11-28T23:38:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:39:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:39:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=3.8Mi, TotalAlloc=260.1Mi, Sys=17.8Mi, NumGC=81","level":"stat"}
+{"@timestamp":"2025-11-28T23:39:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:40:00.998+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:40:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=6.6Mi, TotalAlloc=263.0Mi, Sys=17.8Mi, NumGC=81","level":"stat"}
+{"@timestamp":"2025-11-28T23:40:16.239+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:41:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:41:16.222+08:00","caller":"stat/usage.go:82","content":"CPU: 4m, MEMORY: Alloc=6.2Mi, TotalAlloc=265.9Mi, Sys=17.8Mi, NumGC=82","level":"stat"}
+{"@timestamp":"2025-11-28T23:41:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 4, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:42:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:42:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=6.0Mi, TotalAlloc=269.0Mi, Sys=17.8Mi, NumGC=83","level":"stat"}
+{"@timestamp":"2025-11-28T23:42:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:43:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:43:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=5.5Mi, TotalAlloc=271.9Mi, Sys=17.8Mi, NumGC=84","level":"stat"}
+{"@timestamp":"2025-11-28T23:43:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:44:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:44:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 7m, MEMORY: Alloc=5.2Mi, TotalAlloc=275.0Mi, Sys=17.8Mi, NumGC=85","level":"stat"}
+{"@timestamp":"2025-11-28T23:44:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 7, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:45:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:45:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 5m, MEMORY: Alloc=5.0Mi, TotalAlloc=277.9Mi, Sys=17.8Mi, NumGC=86","level":"stat"}
+{"@timestamp":"2025-11-28T23:45:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 5, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:46:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:46:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 12m, MEMORY: Alloc=4.6Mi, TotalAlloc=280.9Mi, Sys=17.8Mi, NumGC=87","level":"stat"}
+{"@timestamp":"2025-11-28T23:46:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:47:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:47:16.218+08:00","caller":"stat/usage.go:82","content":"CPU: 3m, MEMORY: Alloc=4.2Mi, TotalAlloc=283.9Mi, Sys=17.8Mi, NumGC=88","level":"stat"}
+{"@timestamp":"2025-11-28T23:47:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 3, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:48:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:48:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 3m, MEMORY: Alloc=3.9Mi, TotalAlloc=286.9Mi, Sys=17.8Mi, NumGC=89","level":"stat"}
+{"@timestamp":"2025-11-28T23:48:16.236+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 3, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:49:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:49:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 13m, MEMORY: Alloc=3.6Mi, TotalAlloc=290.0Mi, Sys=17.8Mi, NumGC=90","level":"stat"}
+{"@timestamp":"2025-11-28T23:49:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:49:40.344+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:54402 - /user.UserService/Register - {\"username\":\"tester_1764344980\",\"email\":\"tester_1764344980@example.com\",\"password\":\"Passw0rd!\",\"first_name\":\"Test\",\"last_name\":\"User\"}","duration":"0.0ms","level":"info","span":"b52bc62756105a1c","trace":"5d7926f178cd18a010199ef106850cc6"}
+{"@timestamp":"2025-11-28T23:49:40.361+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:54402 - /user.UserService/Login - {\"email\":\"tester_1764344980@example.com\",\"password\":\"Passw0rd!\"}","duration":"0.0ms","level":"info","span":"a8d64d88b3969300","trace":"eb688e5ce32f35437f2b26e1368e2aff"}
+{"@timestamp":"2025-11-28T23:50:00.994+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:50:16.217+08:00","caller":"stat/usage.go:82","content":"CPU: 33m, MEMORY: Alloc=3.7Mi, TotalAlloc=293.1Mi, Sys=17.8Mi, NumGC=91","level":"stat"}
+{"@timestamp":"2025-11-28T23:50:16.235+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 33, total: 2, pass: 2, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:51:00.993+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-28T23:51:16.219+08:00","caller":"stat/usage.go:82","content":"CPU: 26m, MEMORY: Alloc=6.5Mi, TotalAlloc=295.9Mi, Sys=17.8Mi, NumGC=91","level":"stat"}
+{"@timestamp":"2025-11-28T23:51:16.234+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 24, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-28T23:51:40.472+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+{"@timestamp":"2025-11-28T23:51:41.476+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+Starting rpc server at 0.0.0.0:8081...
+{"@timestamp":"2025-11-29T00:00:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 18m, MEMORY: Alloc=4.6Mi, TotalAlloc=8.9Mi, Sys=17.3Mi, NumGC=4","level":"stat"}
+{"@timestamp":"2025-11-29T00:00:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 18, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:01:35.928+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.6Mi, TotalAlloc=11.9Mi, Sys=17.3Mi, NumGC=5","level":"stat"}
+{"@timestamp":"2025-11-29T00:01:36.028+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:02:35.924+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.5Mi, TotalAlloc=14.9Mi, Sys=17.3Mi, NumGC=6","level":"stat"}
+{"@timestamp":"2025-11-29T00:02:36.027+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:03:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=4.3Mi, TotalAlloc=17.8Mi, Sys=17.3Mi, NumGC=7","level":"stat"}
+{"@timestamp":"2025-11-29T00:03:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:04:35.925+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=4.1Mi, TotalAlloc=20.8Mi, Sys=17.3Mi, NumGC=8","level":"stat"}
+{"@timestamp":"2025-11-29T00:04:36.037+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:05:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 32m, MEMORY: Alloc=3.9Mi, TotalAlloc=23.9Mi, Sys=17.3Mi, NumGC=9","level":"stat"}
+{"@timestamp":"2025-11-29T00:05:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 30, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:06:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 24m, MEMORY: Alloc=3.5Mi, TotalAlloc=26.9Mi, Sys=17.3Mi, NumGC=10","level":"stat"}
+{"@timestamp":"2025-11-29T00:06:36.029+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 24, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:07:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=6.2Mi, TotalAlloc=29.6Mi, Sys=17.3Mi, NumGC=10","level":"stat"}
+{"@timestamp":"2025-11-29T00:07:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:08:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 11m, MEMORY: Alloc=6.1Mi, TotalAlloc=32.6Mi, Sys=17.3Mi, NumGC=11","level":"stat"}
+{"@timestamp":"2025-11-29T00:08:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 11, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:09:31.202+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:58122 - /user.UserService/Register - {\"username\":\"lll\",\"email\":\"greta@163.com\",\"password\":\"123456\",\"first_name\":\"lhy\",\"last_name\":\"lhy\"}","duration":"0.1ms","level":"info","span":"6708b24d3bde0ab9","trace":"ad84dc049df205158010918705ab8876"}
+{"@timestamp":"2025-11-29T00:09:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=6.0Mi, TotalAlloc=35.6Mi, Sys=17.3Mi, NumGC=12","level":"stat"}
+{"@timestamp":"2025-11-29T00:09:36.027+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 16, total: 1, pass: 1, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:10:31.204+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.1ms, 90th: 0.1ms, 99th: 0.1ms, 99.9th: 0.1ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:10:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=5.9Mi, TotalAlloc=38.6Mi, Sys=17.3Mi, NumGC=13","level":"stat"}
+{"@timestamp":"2025-11-29T00:10:36.033+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:11:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:11:35.925+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=5.6Mi, TotalAlloc=41.5Mi, Sys=17.3Mi, NumGC=14","level":"stat"}
+{"@timestamp":"2025-11-29T00:11:36.027+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:12:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:12:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 12m, MEMORY: Alloc=5.5Mi, TotalAlloc=44.5Mi, Sys=17.3Mi, NumGC=15","level":"stat"}
+{"@timestamp":"2025-11-29T00:12:36.031+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 12, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:13:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:13:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 14m, MEMORY: Alloc=5.4Mi, TotalAlloc=47.5Mi, Sys=17.3Mi, NumGC=16","level":"stat"}
+{"@timestamp":"2025-11-29T00:13:36.028+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 14, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:14:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:14:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 15m, MEMORY: Alloc=5.3Mi, TotalAlloc=50.5Mi, Sys=17.3Mi, NumGC=17","level":"stat"}
+{"@timestamp":"2025-11-29T00:14:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:15:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:15:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 32m, MEMORY: Alloc=5.0Mi, TotalAlloc=53.5Mi, Sys=17.3Mi, NumGC=18","level":"stat"}
+{"@timestamp":"2025-11-29T00:15:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 32, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:16:31.209+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:16:35.920+08:00","caller":"stat/usage.go:82","content":"CPU: 17m, MEMORY: Alloc=4.6Mi, TotalAlloc=56.5Mi, Sys=17.3Mi, NumGC=19","level":"stat"}
+{"@timestamp":"2025-11-29T00:16:36.028+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 17, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:17:00.061+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:38776 - /user.UserService/Register - {\"username\":\"lhy\",\"email\":\"greatlihy11@163.com\",\"password\":\"123456\",\"first_name\":\"l\",\"last_name\":\"hy\"}","duration":"0.0ms","level":"info","span":"c89ede5550aebcf5","trace":"ecf9fb9acdcd354ef3c5853e8ad014cc"}
+{"@timestamp":"2025-11-29T00:17:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:17:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 18m, MEMORY: Alloc=4.3Mi, TotalAlloc=59.4Mi, Sys=17.3Mi, NumGC=20","level":"stat"}
+{"@timestamp":"2025-11-29T00:17:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 18, total: 1, pass: 1, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:18:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:18:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=3.9Mi, TotalAlloc=62.4Mi, Sys=17.3Mi, NumGC=21","level":"stat"}
+{"@timestamp":"2025-11-29T00:18:36.030+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:19:31.208+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:19:32.411+08:00","caller":"serverinterceptors/statinterceptor.go:90","content":"192.168.47.166:38776 - /user.UserService/Login - {\"email\":\"greatlihy11@163.com\",\"password\":\"123456\"}","duration":"0.1ms","level":"info","span":"38db125194fe1b63","trace":"bebe1fc839d4f504ff1c39d00c75b4e3"}
+{"@timestamp":"2025-11-29T00:19:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 22m, MEMORY: Alloc=3.7Mi, TotalAlloc=65.5Mi, Sys=17.3Mi, NumGC=22","level":"stat"}
+{"@timestamp":"2025-11-29T00:19:36.032+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 22, total: 1, pass: 1, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:20:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.1ms, 90th: 0.1ms, 99th: 0.1ms, 99.9th: 0.1ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:20:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 44m, MEMORY: Alloc=6.4Mi, TotalAlloc=68.3Mi, Sys=17.3Mi, NumGC=22","level":"stat"}
+{"@timestamp":"2025-11-29T00:20:36.030+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 44, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:21:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:21:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 28m, MEMORY: Alloc=6.1Mi, TotalAlloc=71.2Mi, Sys=17.3Mi, NumGC=23","level":"stat"}
+{"@timestamp":"2025-11-29T00:21:36.027+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 28, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:22:31.204+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:22:35.926+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=5.7Mi, TotalAlloc=74.2Mi, Sys=17.3Mi, NumGC=24","level":"stat"}
+{"@timestamp":"2025-11-29T00:22:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 15, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:23:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:23:35.919+08:00","caller":"stat/usage.go:82","content":"CPU: 21m, MEMORY: Alloc=5.3Mi, TotalAlloc=77.2Mi, Sys=17.3Mi, NumGC=25","level":"stat"}
+{"@timestamp":"2025-11-29T00:23:36.053+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 20, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:24:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:24:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 16m, MEMORY: Alloc=5.0Mi, TotalAlloc=80.2Mi, Sys=17.3Mi, NumGC=26","level":"stat"}
+{"@timestamp":"2025-11-29T00:24:36.027+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 16, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:25:31.204+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:25:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 30m, MEMORY: Alloc=4.7Mi, TotalAlloc=83.2Mi, Sys=17.3Mi, NumGC=27","level":"stat"}
+{"@timestamp":"2025-11-29T00:25:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 30, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:26:31.202+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:26:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 19m, MEMORY: Alloc=4.3Mi, TotalAlloc=86.2Mi, Sys=17.3Mi, NumGC=28","level":"stat"}
+{"@timestamp":"2025-11-29T00:26:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 19, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:27:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:27:35.916+08:00","caller":"stat/usage.go:82","content":"CPU: 25m, MEMORY: Alloc=3.8Mi, TotalAlloc=89.2Mi, Sys=17.3Mi, NumGC=29","level":"stat"}
+{"@timestamp":"2025-11-29T00:27:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 25, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:28:31.203+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:28:35.923+08:00","caller":"stat/usage.go:82","content":"CPU: 20m, MEMORY: Alloc=3.6Mi, TotalAlloc=92.3Mi, Sys=17.3Mi, NumGC=30","level":"stat"}
+{"@timestamp":"2025-11-29T00:28:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 23, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:29:31.204+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}
+{"@timestamp":"2025-11-29T00:29:35.917+08:00","caller":"stat/usage.go:82","content":"CPU: 59m, MEMORY: Alloc=6.3Mi, TotalAlloc=95.0Mi, Sys=17.3Mi, NumGC=30","level":"stat"}
+{"@timestamp":"2025-11-29T00:29:36.026+08:00","caller":"load/sheddingstat.go:61","content":"(rpc) shedding_stat [1m], cpu: 56, total: 0, pass: 0, drop: 0","level":"stat"}
+{"@timestamp":"2025-11-29T00:30:01.802+08:00","caller":"proc/shutdown.go:84","content":"Got signal 15, shutting down...","level":"info"}
+{"@timestamp":"2025-11-29T00:30:02.803+08:00","caller":"stat/metrics.go:210","content":"(user.rpc) - qps: 0.0/s, drops: 0, avg time: 0.0ms, med: 0.0ms, 90th: 0.0ms, 99th: 0.0ms, 99.9th: 0.0ms","level":"stat"}

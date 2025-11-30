@@ -1,0 +1,198 @@
+syntax = "v1"
+
+type UserLoginRequest {
+	Email    string `json:"email"`
+	Password string `json:"password"`
+}
+
+type UserLoginResponse {
+	AccessToken string `json:"access_token"`
+	ExpiresAt   int64  `json:"expires_at"`
+}
+
+type RegisterRequest {
+	Username  string `json:"username"`
+	Email     string `json:"email"`
+	Password  string `json:"password"`
+	FirstName string `json:"first_name"`
+	LastName  string `json:"last_name"`
+}
+
+type RegisterResponse {
+	Id        int64  `json:"id"`
+	Username  string `json:"username"`
+	Email     string `json:"email"`
+	FirstName string `json:"first_name"`
+	LastName  string `json:"last_name"`
+	Avatar    string `json:"avatar"`
+	Bio       string `json:"bio"`
+	CreatedAt int64  `json:"created_at"`
+	UpdatedAt int64  `json:"updated_at"`
+}
+
+type GetProfileRequest {
+	UserId int64 `path:"user_id"`
+}
+
+type GetProfileResponse {
+	Id        int64  `json:"id"`
+	Username  string `json:"username"`
+	Email     string `json:"email"`
+	FirstName string `json:"first_name"`
+	LastName  string `json:"last_name"`
+	Avatar    string `json:"avatar"`
+	Bio       string `json:"bio"`
+	PostCount int32  `json:"post_count"`
+	CreatedAt int64  `json:"created_at"`
+	UpdatedAt int64  `json:"updated_at"`
+}
+
+type Post {
+	Id            int64  `json:"id"`
+	Title         string `json:"title"`
+	Content       string `json:"content"`
+	Excerpt       string `json:"excerpt"`
+	Slug          string `json:"slug"`
+	Status        string `json:"status"`
+	CommentStatus string `json:"comment_status"`
+	CommentCount  int32  `json:"comment_count"`
+	CreatedAt     int64  `json:"created_at"`
+	UpdatedAt     int64  `json:"updated_at"`
+	PublishedAt   int64  `json:"published_at"`
+	DeletedAt     int64  `json:"deleted_at"`
+	UserId        int64  `json:"user_id"`
+}
+
+type CreatePostRequest {
+	UserId        int64  `json:"user_id"`
+	Title         string `json:"title"`
+	Content       string `json:"content"`
+	Excerpt       string `json:"excerpt"`
+	Slug          string `json:"slug"`
+	Status        string `json:"status"`
+	CommentStatus string `json:"comment_status"`
+}
+
+type CreatePostResponse {
+	Post Post `json:"post"`
+}
+
+type UpdatePostRequest {
+	Id            int64  `path:"id"`
+	UserId        int64  `json:"user_id"`
+	Title         string `json:"title"`
+	Content       string `json:"content"`
+	Excerpt       string `json:"excerpt"`
+	Status        string `json:"status"`
+	CommentStatus string `json:"comment_status"`
+}
+
+type UpdatePostResponse {
+	Post Post `json:"post"`
+}
+
+type GetPostRequest {
+	Id int64 `path:"id"`
+}
+
+type GetPostResponse {
+	Post Post `json:"post"`
+}
+
+type ListPostsRequest {
+	Page   int32  `form:"page"`
+	Limit  int32  `form:"limit"`
+	Status string `form:"status"`
+}
+
+type ListPostsResponse {
+	Total int64  `json:"total"`
+	Posts []Post `json:"posts"`
+	Page  int32  `json:"page"`
+	Limit int32  `json:"limit"`
+}
+
+type ListUserPostsRequest {
+	UserId int64  `path:"user_id"`
+	Page   int32  `form:"page"`
+	Limit  int32  `form:"limit"`
+	Status string `form:"status"`
+}
+
+type ListUserPostsResponse {
+	Total int64  `json:"total"`
+	Posts []Post `json:"posts"`
+	Page  int32  `json:"page"`
+	Limit int32  `json:"limit"`
+}
+
+type Comment {
+	Id          int64  `json:"id"`
+	Content     string `json:"content"`
+	PostId      int64  `json:"post_id"`
+	ParentId    int64  `json:"parent_id"`
+	Status      string `json:"status"`
+	AuthorName  string `json:"author_name"`
+	AuthorEmail string `json:"author_email"`
+	AuthorUrl   string `json:"author_url"`
+	CreatedAt   int64  `json:"created_at"`
+	UpdatedAt   int64  `json:"updated_at"`
+}
+
+type CreateCommentRequest {
+	UserId   int64  `json:"user_id"`
+	PostId   int64  `json:"post_id"`
+	Content  string `json:"content"`
+	ParentId int64  `json:"parent_id"`
+}
+
+type CreateCommentResponse {
+	Comment Comment `json:"comment"`
+}
+
+type ListCommentsRequest {
+	PostId int64  `form:"post_id"`
+	Page   int32  `form:"page"`
+	Limit  int32  `form:"limit"`
+	Status string `form:"status"`
+}
+
+type ListCommentsResponse {
+	Total    int64     `json:"total"`
+	Comments []Comment `json:"comments"`
+	Page     int32     `json:"page"`
+	Limit    int32     `json:"limit"`
+}
+
+service blog-api {
+	@handler Register
+	post /user/register (RegisterRequest) returns (RegisterResponse)
+
+	@handler Login
+	post /user/login (UserLoginRequest) returns (UserLoginResponse)
+
+	@handler GetProfile
+	get /user/profile/:user_id (GetProfileRequest) returns (GetProfileResponse)
+
+	@handler CreatePost
+	post /posts (CreatePostRequest) returns (CreatePostResponse)
+
+	@handler UpdatePost
+	put /posts/:id (UpdatePostRequest) returns (UpdatePostResponse)
+
+	@handler GetPost
+	get /posts/:id (GetPostRequest) returns (GetPostResponse)
+
+	@handler ListPosts
+	get /posts (ListPostsRequest) returns (ListPostsResponse)
+
+	@handler ListUserPosts
+	get /users/:user_id/posts (ListUserPostsRequest) returns (ListUserPostsResponse)
+
+	@handler CreateComment
+	post /comments (CreateCommentRequest) returns (CreateCommentResponse)
+
+	@handler ListComments
+	get /comments (ListCommentsRequest) returns (ListCommentsResponse)
+}
+
